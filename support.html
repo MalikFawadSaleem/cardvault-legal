@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CardVault Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, plain legal page for a card-scanner app
+   IDEA: the app's own pink-red scan card, then a clean reading column
+   PICTURE: the CardVault icon mark beside the title
+   COLOUR and TYPE: app pink #E0457B to red #E5533D on white / near-black at night; Inter
+   LAYOUT: header band, section links, one reading column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0d10);--ink:light-dark(#17141a,#efeaf0);--mut:light-dark(#5d5663,#a79fad);--line:light-dark(#ece6ee,#29242d);--pink:#E0457B;--red:#E5533D}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+html{scroll-padding-top:24px}
+header{background:linear-gradient(135deg,var(--pink),var(--red));color:#fff;padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.hd{max-width:760px;margin:auto;display:flex;gap:22px;align-items:center}
+.hd svg{flex:none;width:clamp(64px,12vw,96px);height:auto;filter:drop-shadow(0 8px 18px rgba(90,10,40,.3))}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0 0 6px;font-weight:800;text-wrap:balance}
+header p{margin:0;opacity:.9}
+nav{max-width:760px;margin:auto;padding:18px max(5vw,16px) 0;display:flex;gap:10px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{border-color:var(--pink);color:var(--pink);outline:none}
+main{max-width:760px;margin:auto;padding:8px max(5vw,16px) 64px}
+h2{font-size:28px;line-height:1.1;margin:48px 0 4px}
+.eff{color:var(--mut);font-size:14px;margin:0 0 8px}
+h3{font-size:17px;margin:26px 0 4px}
+p,li{margin:0 0 10px}
+ul{padding-left:20px}
+hr{border:0;border-top:1px solid var(--line);margin:48px 0 0}
+a{color:var(--pink)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--pink),var(--red));color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px}
+footer{color:var(--mut);font-size:14px;text-align:center;padding:0 16px 40px}
+</style>
+</head>
+<body>
+<header><div class="hd">
+<svg viewBox="0 0 192 192" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0457B"/><stop offset="1" stop-color="#E5533D"/></linearGradient></defs>
+<rect width="192" height="192" rx="42" fill="url(#g)" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M30 52V30h22M162 52V30h-22M30 140v22h22M162 140v22h-22"/></g>
+<rect x="50" y="56" width="64" height="88" rx="9" fill="#fff" opacity=".35" transform="rotate(-15 82 100)"/>
+<g transform="rotate(6 104 94)"><rect x="72" y="50" width="64" height="88" rx="9" fill="#fff"/><circle cx="102" cy="90" r="13" fill="none" stroke="#E0457B" stroke-width="7"/><path d="M112 100l10 10" stroke="#E0457B" stroke-width="7" stroke-linecap="round"/></g></svg>
+<div><h1>CardVault Support</h1><p>Help with scanning, your collection and CardVault Pro.</p></div>
+</div></header>
+<nav><a href="#contact">Contact us</a><a href="#faq">Common questions</a><a href="index.html#privacy">Privacy Policy</a><a href="index.html#terms">Terms of Use</a></nav>
+<main>
+<section id="contact">
+<h2>Contact us</h2>
+<p>Send us a question, a bug report or a feature idea. We usually reply within 2 business days.</p>
+<p><a class="btn" href="https://github.com/MalikFawadSaleem/cardvault-legal/issues/new?title=Support%20request&amp;body=Device%20%28e.g.%20iPhone%2015%29%3A%0AiOS%2FAndroid%20version%3A%0AWhat%20happened%3A%0A">Open a support request</a></p>
+<p class="eff">Opens a request form on GitHub (free account needed). Please do not include payment details.</p>
+</section>
+<section id="faq">
+<h2>Common questions</h2>
+<h3>The scanner does not recognise my card</h3>
+<p>Use good light, hold the card flat and fill the frame. Avoid glare on holo cards. You can also pick a clear photo from your library, or search the card by name.</p>
+<h3>The camera shows a black screen</h3>
+<p>Allow camera access: iPhone Settings → CardVault → Camera, or Android Settings → Apps → CardVault → Permissions.</p>
+<h3>How do I cancel CardVault Pro?</h3>
+<ul><li>iPhone: Settings → your name → Subscriptions → CardVault.</li><li>Android: Google Play → Payments &amp; subscriptions → Subscriptions.</li></ul>
+<p>Cancel at least 24 hours before renewal to avoid the next charge.</p>
+<h3>I bought Pro but it is not unlocked</h3>
+<p>Open the Pro screen and tap <b>Restore</b>, signed in with the same Apple ID or Google account you used to buy.</p>
+<h3>How do I get a refund?</h3>
+<p>Payments are handled by Apple or Google. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> or through Google Play order history.</p>
+<h3>Is the centering grade official?</h3>
+<p>No. It is an estimate to help you decide before sending a card to a grading company.</p>
+<h3>Where is my collection stored?</h3>
+<p>Only on your device. Deleting the app deletes your collection.</p>
+</section>
+</main>
+<footer>CardVault · <a href="index.html#privacy">Privacy</a> · <a href="index.html#terms">Terms</a></footer>
+</body>
+</html>
